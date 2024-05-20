@@ -1,0 +1,1 @@
+-. [parameter impact on video generatio](https://github.com/TMElyralab/MuseV/wiki/link)
